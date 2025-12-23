@@ -1,6 +1,6 @@
 module booking-system
 
-go 1.23.3
+go 1.24.0
 
 require (
 	github.com/google/uuid v1.6.0
@@ -11,5 +11,5 @@ require (
 
 require (
 	github.com/gorilla/securecookie v1.1.2 // indirect
-	golang.org/x/crypto v0.40.0
+	golang.org/x/crypto v0.45.0
 )
